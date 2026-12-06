@@ -18,14 +18,14 @@ Would a 10% discount for high-value customers pay for itself? I built a SQL and 
 `SQL` `Python` `statsmodels` `EconML` `Streamlit` `pytest`
 
 ### AI Application Copilot
-A browser copilot for long application forms, designed around one rule: AI may only say what it can ground in confirmed facts. Rules come first and AI last. Short answers are chosen from a list of confirmed facts or abstained; essay numbers are checked against cited records; edits are never overwritten; the person reviews and submits. The code is private; the case study uses fictional data.
+A browser copilot for long application forms, designed around one rule: AI may only say what it can ground in confirmed facts. Rules come first and AI last. Short answers are chosen from a list of confirmed facts or abstained; essay numbers are checked against cited records; edits are never overwritten; the person reviews and submits. I own the product requirements, evaluation and test design; most of the code was written with AI coding agents (Claude Code, Codex). The code is private; the case study uses fictional data.
 
 [Case study](https://tcampayne.github.io/projects/application-copilot/)
 
 `Python` `LLM structured output` `Browser extension` `pytest`
 
 ### FP&A Profitability Dashboard
-An interactive Tableau dashboard comparing revenue, margin, R&D and advertising spend across companies and industries, fiscal years 2000–2023.
+A two-view Tableau dashboard for seeing where profit comes from: revenue, margin, R&D and advertising spend compared across companies and industries, fiscal years 2000–2023.
 
 [Case study](https://tcampayne.github.io/projects/fpa-dashboard/) · [Live dashboard](https://public.tableau.com/views/Company_Performance_Dashboard/d1_PerformanceOverview) · [Repository](https://github.com/tcampayne/fpa-profitability-market-trends-dashboard)
 
