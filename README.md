@@ -1,90 +1,45 @@
 # Tristen Campayne
-**Product Analytics | Experimentation, Causal Inference & Scalable SQL**
 
-I build experiment pipelines and causal analyses that help teams decide what to launch, who to target, and when measured lift is actually profitable.
+**Data Science · Product · Applied AI**
 
-UCF Business Administration: Marketing student graduating December 2026. 
+I solve business problems with data, experiments and applied AI, combining technical execution, analytical rigor and product judgment. BSBA in Marketing at UCF, expected December 2026.
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-blue?logo=linkedin)](https://www.linkedin.com/in/tristen-campayne/)
-[![Tableau](https://img.shields.io/badge/Tableau-Public-orange?logo=tableau)](https://public.tableau.com/app/profile/tristen.campayne)
-[![Email](https://img.shields.io/badge/Email-red?logo=gmail)](mailto:tcampayne@gmail.com)
+**Portfolio and case studies: [tcampayne.github.io](https://tcampayne.github.io/)** · [LinkedIn](https://www.linkedin.com/in/tristen-campayne/)
 
 ---
 
-## About
+## Selected work
 
-I'm focused on product analytics roles where experimentation, causal inference, and SQL-backed decision systems matter. My work centers on A/B testing, incrementality measurement, heterogeneous treatment effects, and reproducible analytics pipelines.
+### Promotion Incrementality: a known-effect simulation study
+Would a 10% discount for high-value customers pay for itself? I built a SQL and Python experiment analysis on public Instacart orders with simulated prices and a **planted +8% effect**, to test whether the analysis could find the truth. It recovered **+$28.50 per user vs +$27.99 true** (95% CI $23.90–$33.11). The discount cost **$37.79** per user, so I recommended against a blanket rollout. A causal forest found "segments" that cannot exist under a constant effect: a useful lesson in false heterogeneity.
 
-Current focus areas:
-- Experiment design and causal measurement
-- SQL pipelines for experiment-ready datasets
-- Revenue, basket size, AOV, and customer behavior analysis
-- Translating statistical results into launch, targeting, and pricing recommendations
+[Case study](https://tcampayne.github.io/projects/promotion-incrementality/) · [Code and tests](https://github.com/tcampayne/targeted-promotion-incrementality-experiment) · [Interactive app](https://targeted-promotion-incrementality-experiment-ltfx4qbfgnsn5ey2x.streamlit.app) (may take ~30 s to wake)
 
----
+`SQL` `Python` `statsmodels` `EconML` `Streamlit` `pytest`
 
-## Featured Work
+### AI Application Copilot
+A browser copilot for long application forms, designed around one rule: AI may only say what it can ground in confirmed facts. Rules come first and AI last. Short answers are chosen from a list of confirmed facts or abstained; essay numbers are checked against cited records; edits are never overwritten; the person reviews and submits. The code is private; the case study uses fictional data.
 
-### A/B Promotion Incrementality Analysis
-**[View Project Repo](https://github.com/tcampayne/targeted-promotion-incrementality-experiment)**
+[Case study](https://tcampayne.github.io/projects/application-copilot/)
 
-Designed and analyzed a randomized promotion experiment to determine whether a 10% discount created incremental revenue or subsidized purchases users would have made anyway.
+`Python` `LLM structured output` `Browser extension` `pytest`
 
-**Decision outcome:** The promotion generated gross lift but was not profitable under the simplified cost model, leading to a recommendation against blanket rollout and toward targeted retesting.
+### FP&A Profitability Dashboard
+An interactive Tableau dashboard comparing revenue, margin, R&D and advertising spend across companies and industries, fiscal years 2000–2023.
 
-**Impact:**
-- Measured **+$28.50 incremental revenue per user** over 6 weeks, 95% CI: [$23.90, $33.11]
-- Estimated **+8.2% simulated gross revenue lift** across **61.9K users**
-- Projected **$1.7M gross revenue lift before discount costs**
-- Found estimated **net impact of -$9.29 per user** under the simplified cost model
-- Used causal forest HTE analysis to identify segments where targeted discounting may outperform broad rollout
+[Case study](https://tcampayne.github.io/projects/fpa-dashboard/) · [Live dashboard](https://public.tableau.com/views/Company_Performance_Dashboard/d1_PerformanceOverview) · [Repository](https://github.com/tcampayne/fpa-profitability-market-trends-dashboard)
 
-**Approach:**
-- Designed a randomized experiment across ~61.9K users
-- Built an end-to-end SQL pipeline from staging to core tables to experiment-ready marts
-- Validated treatment/control balance and diagnosed pre-treatment trends through event-study analysis
-- Connected statistical results to a clear business recommendation: avoid blanket rollout; test lower discount levels or targeted offers
-
-**Methods:**
-- Difference-in-Differences with pre-trend diagnostics
-- Two-way fixed effects regression with user and time fixed effects
-- Cluster-robust standard errors
-- Exploratory heterogeneous treatment effects via causal forests
-
-**Tools:** SQL | Python | Pandas | EconML | Streamlit
+`Tableau` `Excel`
 
 ---
 
-### FP&A Profitability & Competitive Trends Dashboard
-**[View Repo](https://github.com/tcampayne/fpa-profitability-market-trends-dashboard)**
+## Tools I use
 
-Built a SQL-backed Tableau dashboard to analyze profitability, investment efficiency, and competitive trends across 500+ public companies and 20 years of financial data.
+**Analysis:** SQL (PostgreSQL), Python (pandas, statsmodels, scikit-learn, EconML)
+**Experimentation:** randomized A/B analysis, difference-in-differences, event studies, synthetic control
+**BI and apps:** Tableau, Streamlit
+**Engineering practice:** pytest, GitHub Actions, AI-assisted development (Claude Code, Codex), disclosed in each project
 
-- Modeled company-level profitability and growth trends using reusable SQL marts
-- Created executive views for KPI drill-downs, industry benchmarking, and trend diagnosis
-- Applied OLS regression to estimate relationships between R&D, advertising spend, and revenue growth
-- Reduced recurring KPI refresh time by 40%
+## Contact
 
-**Tools:** SQL | Tableau | Excel
-
----
-
-## Skills
-
-| Area | Tools & Methods |
-|---|---|
-| Experimentation | A/B Testing, Difference-in-Differences, Event Studies, TWFE, Causal Forests |
-| Analytics Engineering | SQL Pipelines, Experiment Marts, Reproducible Analysis Workflows |
-| Languages | SQL (PostgreSQL), Python, R |
-| Libraries | Pandas, EconML, scikit-learn, Streamlit |
-| BI & Visualization | Tableau, Power BI |
-| Platforms | Snowflake, Databricks |
-
----
-
-## Connect
-
-- [LinkedIn](https://www.linkedin.com/in/tristen-campayne/)
-- [Tableau Public](https://public.tableau.com/app/profile/tristen.campayne)
-- [GitHub](https://github.com/tcampayne/)
-- [tcampayne@gmail.com](mailto:tcampayne@gmail.com)
+[LinkedIn](https://www.linkedin.com/in/tristen-campayne/) (preferred) · [tcampayne@gmail.com](mailto:tcampayne@gmail.com)
