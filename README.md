@@ -31,12 +31,23 @@ A two-view Tableau dashboard for seeing where profit comes from: revenue, margin
 
 `Tableau` `Excel`
 
+### LibTech Semester Access
+How should UCF design a semester laptop loan? Our student team ran two focus groups and a choice-based conjoint study with **84 completed responses**. In the team's simulator, extending the loan from one week to a full semester raised preference from **44.92% to 57.02%**, and the longer loan was worth an estimated **$37.08 per semester**. We recommended a limited pilot with the loan included in tuition. I worked across discovery, survey design, analysis and the recommendation.
+
+[Case study](https://tcampayne.github.io/projects/libtech-conjoint/)
+
+`Focus groups` `Choice-based conjoint` `Sawtooth Discover`
+
+### Also: Costco Meal Prep Strategy
+An independent UCF team proposal with a seven-year cash flow model. The decision depends on one assumption: selling 35 food-court items per warehouse per day projects **+$32.03M** NPV, while 35 per week projects **−$71.58M**. That is the number I would test first. [Case study](https://tcampayne.github.io/projects/costco-meal-prep/)
+
 ---
 
 ## Tools I use
 
 **Analysis:** SQL (PostgreSQL), Python (pandas, statsmodels, scikit-learn, EconML)
 **Experimentation:** randomized A/B analysis, difference-in-differences, event studies, synthetic control
+**Product research:** focus groups, choice-based conjoint, pricing simulation
 **BI and apps:** Tableau, Streamlit
 **Engineering practice:** pytest, GitHub Actions, AI-assisted development (Claude Code, Codex), disclosed in each project
 
