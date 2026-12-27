@@ -20,12 +20,12 @@ Would a 10% discount for high-value customers pay for itself? I built a SQL and 
 ### AI Application Copilot
 A human-in-the-loop browser assistant for complex application workflows, combining deterministic rules, evidence-grounded LLM responses, structured validation and user-controlled execution. AI answers must be grounded in confirmed facts or it abstains; the person reviews every page and clicks Submit. I independently led the product definition, requirements, safety policies, evaluation framework and regression testing, and implemented it with Claude Code and Codex as AI coding agents, which generated most of the code. The code is private; the case study uses fictional data.
 
-[Case study](https://tcampayne.github.io/projects/application-copilot/)
+[Case study and demo](https://tcampayne.github.io/projects/application-copilot/)
 
 `Python` `LLM structured output` `Browser extension` `pytest`
 
 ### FP&A Profitability Dashboard
-A two-view Tableau dashboard for seeing where profit comes from: revenue, margin, R&D and advertising spend compared across companies and industries, fiscal years 2000–2023.
+Which spending moves with profit? A two-view Tableau dashboard covering two decades of public-company financials. Advertising is the closest match for sales (**R² 36%**), while R&D is the closest match for profit (**39%**). These are associations across companies of very different sizes, not causes.
 
 [Case study](https://tcampayne.github.io/projects/fpa-dashboard/) · [Live dashboard](https://public.tableau.com/views/Company_Performance_Dashboard/d1_PerformanceOverview) · [Repository](https://github.com/tcampayne/fpa-profitability-market-trends-dashboard)
 
@@ -38,7 +38,7 @@ How should UCF design a semester laptop loan? Our student team ran two focus gro
 
 `Focus groups` `Choice-based conjoint` `Sawtooth Discover`
 
-### Also: Costco Meal Prep Strategy
+### Costco Meal Prep Strategy
 An independent UCF team proposal with a seven-year cash flow model. The base case projects **+$32.03M** NPV at a 20% hurdle, but the margin is thin: selling about **7% fewer multipacks** erases the return, while food-court meals have about 27% of room. I would pilot multipack sales first.
 
 [Case study](https://tcampayne.github.io/projects/costco-meal-prep/) · [Model code and tests](https://github.com/tcampayne/costco-meal-prep-capital-budgeting)
@@ -49,11 +49,11 @@ An independent UCF team proposal with a seven-year cash flow model. The base cas
 
 ## Tools I use
 
-**Analysis:** SQL (PostgreSQL), Python (pandas, statsmodels, scikit-learn, EconML)
-**Experimentation:** randomized A/B analysis, difference-in-differences, event studies, synthetic control
-**Product research:** focus groups, choice-based conjoint, pricing simulation
-**BI and apps:** Tableau, Streamlit
-**Engineering practice:** pytest, GitHub Actions, AI-assisted development (Claude Code, Codex), disclosed in each project
+- **Analysis:** SQL (PostgreSQL), Python (pandas, statsmodels, scikit-learn, EconML)
+- **Experimentation:** randomized A/B analysis, difference-in-differences, event studies, synthetic control
+- **Product research:** focus groups, choice-based conjoint, pricing simulation
+- **BI and apps:** Tableau, Streamlit
+- **Engineering practice:** pytest, GitHub Actions, AI-assisted development (Claude Code, Codex), disclosed in each project
 
 ## Contact
 
