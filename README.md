@@ -2,7 +2,7 @@
 
 **Data Science · Product · Applied AI**
 
-I turn complex data into better product and business decisions. My work spans machine learning, causal inference, experimentation and applied AI, with a focus on translating technical insights into measurable business outcomes. BSBA in Marketing at UCF, expected December 2026.
+I turn complex data into better product and business decisions. My work spans machine learning, causal inference, experimentation and applied AI, with a focus on translating technical insights into measurable business outcomes. BSBA in Marketing from UCF, December 2026.
 
 **Portfolio and case studies: [tcampayne.github.io](https://tcampayne.github.io/)** · [LinkedIn](https://www.linkedin.com/in/tristen-campayne/)
 
