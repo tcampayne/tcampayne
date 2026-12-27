@@ -34,12 +34,16 @@ A two-view Tableau dashboard for seeing where profit comes from: revenue, margin
 ### LibTech Semester Access
 How should UCF design a semester laptop loan? Our student team ran two focus groups and a choice-based conjoint study with **84 completed responses**. In the team's simulator, extending the loan from one week to a full semester raised preference from **44.92% to 57.02%**, and the longer loan was worth an estimated **$37.08 per semester**. We recommended a limited pilot with the loan included in tuition. I worked across discovery, survey design, analysis and the recommendation.
 
-[Case study](https://tcampayne.github.io/projects/libtech-conjoint/)
+[Case study](https://tcampayne.github.io/projects/libtech-conjoint/) · [Data and analysis code](https://github.com/tcampayne/libtech-conjoint-analysis)
 
 `Focus groups` `Choice-based conjoint` `Sawtooth Discover`
 
 ### Also: Costco Meal Prep Strategy
-An independent UCF team proposal with a seven-year cash flow model. The decision depends on one assumption: selling 35 food-court items per warehouse per day projects **+$32.03M** NPV, while 35 per week projects **−$71.58M**. That is the number I would test first. [Case study](https://tcampayne.github.io/projects/costco-meal-prep/)
+An independent UCF team proposal with a seven-year cash flow model. The base case projects **+$32.03M** NPV at a 20% hurdle, but the margin is thin: selling about **7% fewer multipacks** erases the return, while food-court meals have about 27% of room. I would pilot multipack sales first.
+
+[Case study](https://tcampayne.github.io/projects/costco-meal-prep/) · [Model code and tests](https://github.com/tcampayne/costco-meal-prep-capital-budgeting)
+
+`Excel` `Python` `pytest`
 
 ---
 
