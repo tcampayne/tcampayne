@@ -12,7 +12,7 @@ BSBA in Marketing, University of Central Florida · December 2026
 
 ### Promotion Incrementality
 
-I simulated a randomized discount experiment using Instacart order histories for **55,102 customers**. I used difference-in-differences to estimate sales lift and a causal forest to test whether the effect varied across customers.
+I simulated a randomized promotion experiment using Instacart order histories for **55,102 customers**. Difference-in-differences estimates came within **3% of the known weekly lift**. Even with the simulated sales increase, a 10% discount cost more than it generated.
 
 `SQL` `Python` `statsmodels` `EconML` `Streamlit` `pytest`
 
@@ -20,7 +20,7 @@ I simulated a randomized discount experiment using Instacart order histories for
 
 ### AI Application Copilot
 
-I designed and evaluated a browser extension that combines rules and structured LLM responses to fill job applications for human review. I used regression tests to check that the assistant preserves user edits and leaves unsupported answers blank.
+I designed a browser assistant that uses rules first and only suggests AI answers backed by verified information. I defined the safety policies and tested whether the assistant preserves edits and leaves unsupported fields blank. Claude Code and Codex generated most of the implementation.
 
 `Python` `LLM structured output` `Browser extension` `pytest`
 
@@ -28,7 +28,7 @@ I designed and evaluated a browser extension that combines rules and structured 
 
 ### FP&A Profitability Dashboard
 
-I built a Tableau dashboard covering **24 fiscal years (2000–2023)** of public-company financial data. I compared revenue and profitability across industries and examined how advertising and R&D spending related to sales and profit.
+I built a two-view Tableau dashboard to compare public companies across **24 fiscal years**. Of the three measures I tested, advertising had the strongest association with sales (R² = 0.36) and R&D with profit (R² = 0.39).
 
 `Tableau` `Excel`
 
@@ -36,7 +36,7 @@ I built a Tableau dashboard covering **24 fiscal years (2000–2023)** of public
 
 ### LibTech Semester Access
 
-Our UCF laptop lending study drew a reported **300 responses** across the project and included **24 focus group participants**. I used choice-based conjoint analysis and pricing simulations to assess how students weighed loan duration, price and laptop quality.
+Our UCF laptop lending study included two focus groups of 12 and a reported **300 responses overall**. I analyzed **84 completed conjoint surveys** and found that price and loan duration mattered more than laptop quality. We recommended a semester-long loan included in tuition.
 
 `Focus groups` `Choice-based conjoint` `Sawtooth Discover`
 
@@ -44,7 +44,7 @@ Our UCF laptop lending study drew a reported **300 responses** across the projec
 
 ### Costco Meal Prep Strategy
 
-I rebuilt our UCF team’s **seven-year discounted cash flow model** in Python to evaluate a proposed meal prep launch. I checked the results against the Excel workbook and calculated the sales volume needed to break even.
+I rebuilt our UCF team’s **seven-year discounted cash flow model** in Python and verified it against the Excel workbook. Holding other assumptions fixed, selling **about 7% fewer multipacks** would bring projected net present value to zero. I’d test demand in a pilot before expanding.
 
 `Excel` `Python` `pytest`
 
@@ -52,7 +52,7 @@ I rebuilt our UCF team’s **seven-year discounted cash flow model** in Python t
 
 ### Trader Joe’s Shopper Research
 
-Our UCF team received **153 submissions** to a survey about parking at the Winter Park store. I analyzed the **78 paired responses** to test whether shoppers who searched longer were more likely to leave.
+I used **78 paired responses** from our UCF survey to test whether shoppers who typically searched longer for parking were more likely to report leaving. The chi-square test was inconclusive, so I proposed a weekend pilot to test signage and parking assistance.
 
 `Survey design` `Statistical testing` `Pilot design`
 
