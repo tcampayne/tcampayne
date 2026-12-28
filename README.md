@@ -32,7 +32,7 @@ I built a two-view Tableau dashboard on public-company financials. Of the three 
 `Tableau` `Excel`
 
 ### LibTech Conjoint & Pricing Analysis
-Our UCF team recommended a semester laptop loan included in tuition. I report **300 study responses** and **two focus groups of 12**. The archived conjoint model used **84 completed responses** and estimated a **$37.08 premium per semester** for extending the loan from one week. I worked across discovery, survey design, analysis and the pilot recommendation.
+Our UCF team recommended a semester laptop loan included in tuition. For the broader study, I report **300 responses** and **two focus groups of 12**. The conjoint model estimated a **$37.08 premium per semester** for extending the loan from one week. I worked across discovery, survey design, analysis and the pilot recommendation.
 
 [Case study](https://tcampayne.github.io/projects/libtech-conjoint/) · [Data and analysis code](https://github.com/tcampayne/libtech-conjoint-analysis)
 
