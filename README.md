@@ -10,7 +10,7 @@ BSBA in Marketing, University of Central Florida · December 2026
 
 ## Selected work
 
-### Promotion Incrementality
+### Promotion Incrementality & Causal Inference
 
 I simulated a randomized promotion experiment using Instacart order histories for **55,102 customers**. Difference-in-differences estimates came within **3% of the known weekly lift**. Even with the simulated sales increase, a 10% discount cost more than it generated.
 
@@ -34,7 +34,7 @@ I built a two-view Tableau dashboard to compare public companies across **24 fis
 
 [Case study](https://tcampayne.github.io/projects/fpa-dashboard/) · [Live dashboard](https://public.tableau.com/views/Company_Performance_Dashboard/d1_PerformanceOverview) · [Repository](https://github.com/tcampayne/fpa-profitability-market-trends-dashboard)
 
-### LibTech Semester Access
+### LibTech Conjoint & Pricing Analysis
 
 Our UCF laptop lending study included two focus groups of 12 and a reported **300 responses overall**. I analyzed **84 completed conjoint surveys** and found that price and loan duration mattered more than laptop quality. We recommended a semester-long loan included in tuition.
 
@@ -42,7 +42,7 @@ Our UCF laptop lending study included two focus groups of 12 and a reported **30
 
 [Case study](https://tcampayne.github.io/projects/libtech-conjoint/) · [Data and analysis code](https://github.com/tcampayne/libtech-conjoint-analysis)
 
-### Costco Meal Prep Strategy
+### Costco Capital Budgeting & Launch Strategy
 
 I rebuilt our UCF team’s **seven-year discounted cash flow model** in Python and verified it against the Excel workbook. Holding other assumptions fixed, selling **about 7% fewer multipacks** would bring projected net present value to zero. I’d test demand in a pilot before expanding.
 
